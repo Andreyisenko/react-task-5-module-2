@@ -1,0 +1,45 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.list {
+  display: flex;
+
+  background-color: rgb(232, 153, 51);
+  padding: 10px;
+  margin: 20px;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.listItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 200px;
+  /* height: 100px; */
+  margin: 10px;
+  background-color: rgb(75, 80, 75);
+  color: white;
+  border: 1px solid;
+  padding: 10px;
+  gap: 10px;
+  border-radius: 10px;
+  margin: 10;
+}
+.btn {
+  color: aliceblue;
+  background-color: rgb(168, 28, 59);
+  min-width: 20px;
+  border-radius: 5px;
+  height: 40px;
+  border-color: rgb(252, 252, 7);
+}
+.parDone {
+  color: rgb(10, 207, 53);
+}
+.parNoDone {
+  color: rgb(251, 5, 5);
+}
