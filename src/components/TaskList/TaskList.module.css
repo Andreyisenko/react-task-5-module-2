@@ -21,15 +21,17 @@
   min-width: 200px;
   /* height: 100px; */
   margin: 10px;
-  background-color: rgb(75, 80, 75);
+  background-color: rgb(83, 87, 83);
   color: white;
   border: 1px solid;
   padding: 10px;
   gap: 10px;
   border-radius: 10px;
   margin: 10;
+  font-size: 22px;
 }
 .btn {
+  font-size: 22px;
   color: aliceblue;
   background-color: rgb(168, 28, 59);
   min-width: 20px;
@@ -42,4 +44,42 @@
 }
 .parNoDone {
   color: rgb(251, 5, 5);
+}
+.onTask {
+  font-size: 22px;
+  color: aliceblue;
+  background-color: rgb(5, 152, 27);
+  min-width: 20px;
+  border-radius: 20px;
+  height: 40px;
+  height: 60px;
+  border-color: rgb(252, 252, 7);
+}
+.notOnTask {
+  font-size: 22px;
+  color: aliceblue;
+  background-color: rgb(244, 78, 7);
+  min-width: 20px;
+  border-radius: 20px;
+  height: 60px;
+  border-color: rgb(252, 252, 7);
+}
+
+.btnTask {
+  width: 100%;
+  display: flex;
+
+  justify-content: center;
+  gap: 20px;
+  background-color: aqua;
+}
+
+.allTask {
+  font-size: 22px;
+  color: aliceblue;
+  background-color: rgb(95, 35, 223);
+  min-width: 20px;
+  border-radius: 20px;
+  height: 60px;
+  border-color: rgb(252, 252, 7);
 }
